@@ -1,5 +1,3 @@
-## Hi there 👋
-
 Welcome to Cartheur Research!
 
 🙋‍♀️ A short introduction - We develop novel hardware and software leading to ideal computing devices that have a _managed_ Ai through how we leverage ML. We use this research to propose personal robots that are interactive and adapt to you over the time that you interact with them. Our AGI is called _aeon_ and is embodied into three different robotic scenes:
