@@ -20,7 +20,7 @@ Our work connects four distinct, related areas:
 
 ## Work with us
 
-Cartheur is seeking investment, commercial partnerships, and product-sales opportunities—not software contributions. We welcome conversations with investors, sales and distribution partners, and prospective customers who can help bring our computing platforms, design programmes, and future companion work to market.
+Cartheur is seeking investment, commercial partnerships, and routes to market—not software contributions. We welcome conversations with investors, sales and distribution partners, and prospective customers for our computing platforms, design programmes, and future companion work.
 
 Email: [contact@cartheur.com](mailto:contact@cartheur.com).
 
