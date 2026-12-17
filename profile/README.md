@@ -18,9 +18,9 @@ Our work connects four distinct, related areas:
 - [Apeiron & Volatco](https://cartheur.com/pages/volatco/) — learning-first agents and the Forth-native hardware platform
 - [Cartheur constellation](https://cartheur.com/pages/constellation/) — the public map of the wider initiative and its distinct responsibilities
 
-## Contribute and connect
+## Work with us
 
-Many repositories here are research, reference, or experimental work. Where a repository accepts contributions, its own documentation is the source of truth for how to participate. For a GLOW design programme, technical enquiry, or collaboration, contact [info@cartheur.com](mailto:info@cartheur.com).
+Cartheur is seeking investment, commercial partnerships, and product-sales opportunities—not software contributions. We welcome conversations with investors, sales and distribution partners, and prospective customers who can help bring our computing platforms, design programmes, and future companion work to market. Contact [info@cartheur.com](mailto:info@cartheur.com).
 
 Cartheur began in 2022, drawing on a longer technical lineage in computing, hardware, and interactive systems. We build physical AI that is safe in its hardware and emotionally safe in its relationships with people.
 
