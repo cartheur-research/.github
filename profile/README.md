@@ -22,5 +22,5 @@ Our work connects four distinct, related areas:
 
 Many repositories here are research, reference, or experimental work. Where a repository accepts contributions, its own documentation is the source of truth for how to participate. For a GLOW design programme, technical enquiry, or collaboration, contact [info@cartheur.com](mailto:info@cartheur.com).
 
-Cartheur began in 2022, drawing on a longer technical lineage in computing, hardware, and interactive systems. Our aim is practical and human-centred: machine intelligence that supports human agency, local control, and meaningful relationships rather than extractive engagement.
+Cartheur began in 2022, drawing on a longer technical lineage in computing, hardware, and interactive systems. We build physical AI that is safe in its hardware and emotionally safe in its relationships with people.
 
