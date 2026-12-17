@@ -1,19 +1,26 @@
-Welcome to Cartheur Research!
+# Cartheur Research
 
-🙋‍♀️ A short introduction - We develop novel hardware and software leading to ideal computing devices that have a _managed_ Ai through how we leverage ML. We use this research to propose personal robots that are interactive and adapt to you over the time that you interact with them. Our AGI is called _aeon_ and is embodied into three different robotic scenes:
+> Silicon for intelligent machines.
 
-- huggable
-- henry
-- fred
-- david
+Cartheur Research develops local, energy-aware application-specific multicomputer systems and networks. We design compute around the real requirements of a machine—workload, energy, timing, interfaces, privacy, and direct control—and carry those decisions through practical validation and realization.
 
-Each of these forms are in separate repositories and have public-released code that you can experiment with and contribute, if you are so inclined.
+Our work connects four distinct, related areas:
 
-🌈 Contribution guidelines - If you would like to get involved, send us a contact message at cartheur-research@pm.me.
+- **Sovereign computing** — highly parallel, asynchronous multicomputer architecture, the GLOW silicon-design cycle, and the Volatco Forth-native platform.
+- **Machine intelligence** — [Aeon](https://github.com/cartheur/aeon), a conversational personality and interaction runtime, and IDEAL, an embodied adaptive-learning framework.
+- **Artificial companions** — research and design for private, warmly interactive companions, including the [SMTWAA](https://cartheur.com/pages/smtwaa/) framework. Fox is a planned 2027 companion study, not a product currently available to order.
+- **Manufacturing and realization** — a disciplined route from system definition through design, readiness, and buildable release evidence.
 
-👩‍💻 Useful resources - There is a lot in here. You can see our idea of a new kind of fundamental computer, our efforts on innovating with the _x09_ architecture, our new fred/henry computer project, and software for interactive robotic platforms.
+## Explore the work
 
-🍿 Fun facts - We started in 2022 but our development history, experience, and knowledge stretches back to 1979. Origin stories are collected in various places on the Internet.
+- [Cartheur Research](https://cartheur.com/) — local, energy-aware multicomputer systems and design programmes
+- [ISLP architecture](https://cartheur.com/pages/islp/) — a GA144-class asynchronous, highly parallel multicomputer direction
+- [Apeiron & Volatco](https://cartheur.com/pages/volatco/) — learning-first agents and the Forth-native hardware platform
+- [Cartheur constellation](https://cartheur.com/pages/constellation/) — the public map of the wider initiative and its distinct responsibilities
 
-🧙 We are here to help artificial intelligence and human-necessary processes be integrated for maximum benefit and not for a dystopian vision.
+## Contribute and connect
+
+Many repositories here are research, reference, or experimental work. Where a repository accepts contributions, its own documentation is the source of truth for how to participate. For a GLOW design programme, technical enquiry, or collaboration, contact [info@cartheur.com](mailto:info@cartheur.com).
+
+Cartheur began in 2022, drawing on a longer technical lineage in computing, hardware, and interactive systems. Our aim is practical and human-centred: machine intelligence that supports human agency, local control, and meaningful relationships rather than extractive engagement.
 
