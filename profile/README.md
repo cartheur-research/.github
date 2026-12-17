@@ -20,7 +20,9 @@ Our work connects four distinct, related areas:
 
 ## Work with us
 
-Cartheur is seeking investment, commercial partnerships, and product-sales opportunities—not software contributions. We welcome conversations with investors, sales and distribution partners, and prospective customers who can help bring our computing platforms, design programmes, and future companion work to market. Contact [contact@cartheur.com](mailto:contact@cartheur.com).
+Cartheur is seeking investment, commercial partnerships, and product-sales opportunities—not software contributions. We welcome conversations with investors, sales and distribution partners, and prospective customers who can help bring our computing platforms, design programmes, and future companion work to market.
+
+Email: [contact@cartheur.com](mailto:contact@cartheur.com).
 
 Cartheur began in 2022, drawing on a longer technical lineage in computing, hardware, and interactive systems. We build physical AI that is safe in its hardware and emotionally safe in its relationships with people.
 
